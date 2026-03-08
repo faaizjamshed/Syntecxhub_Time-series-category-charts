@@ -1,0 +1,18 @@
+
+Sales Analysis Summary
+
+Total Sales: 1830
+
+Monthly Sales:
+month
+2026-01    650
+2026-02    400
+2026-03    780
+Freq: M, Name: sales, dtype: int64
+
+Category Sales:
+category
+Clothing       540
+Electronics    820
+Food           470
+Name: sales, dtype: int64
